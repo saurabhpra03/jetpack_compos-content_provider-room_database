@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">JetpackComposeRoomDBContentProvider</string>
+
+    <string name="empty_image">Please upload image.</string>
+    <string name="name">Name</string>
+    <string name="empty_name">Please enter name.</string>
+    <string name="email_id">Email id</string>
+    <string name="empty_email_id">Please enter email id.</string>
+    <string name="invalid_email_id">Please enter valid email id.</string>
+    <string name="save">Save</string>
+    <string name="created_message">User created successfully.</string>
+    <string name="updated_message">User updated successfully.</string>
+    <string name="deleted_message">User deleted successfully.</string>
+    <string name="no_data_found">No Data Found!</string>
+    <string name="something_went_wrong">Something went wrong! Please try again later.</string>
+    <string name="email_id_already_exists">User with this email id already exists.</string>
+    <string name="user_delete_confirm_msg">Are you sure you want to delete %1$s?</string>
+</resources>
